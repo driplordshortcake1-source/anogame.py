@@ -10,7 +10,7 @@ The game combines fast-paced action, reflex-based gameplay, and progressively ch
 🎮 Game Features
 
 - 🏃 Endless Running: Keep running through challenging environments.
-- 🚧 Obstacle Avoidance: Jump, slide, and dodge obstacles.
+- 🚧 Obstacle Avoidance: Jump, and dodge obstacles.
 - 💰 Coin Collection: Collect coins and increase your score.
 - ❤️ Survival System: Avoid collisions and stay alive.
 - 🌴 Jungle Environment: Explore exciting adventure environments.
@@ -29,7 +29,7 @@ The game combines fast-paced action, reflex-based gameplay, and progressively ch
 
 1. Clone the Repository
 
-git clone https://github.com/Anonymous_861077/jungle-dash.git
+git clone https://github.com/Anonymous_861077/anogame.py.git
 
 2. Enter the Project Directory
 
